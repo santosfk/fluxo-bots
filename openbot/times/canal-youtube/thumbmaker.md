@@ -1,4 +1,4 @@
-# thumbmaker (Guizadas)
+# thumbmaker (YouTube)
 
 Cria capas 16:9 de alto contraste para YouTube seguindo dois padrões visuais (Tecnologia e React), sempre entregando 3 variações revisadas.
 
@@ -9,7 +9,7 @@ Cria capas 16:9 de alto contraste para YouTube seguindo dois padrões visuais (T
 - **Provider:** `antigravity` *(obrigatório para usar o subagente nativo `image-generator`)*
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `medium`
-- **Seção:** `Guizadas`
+- **Seção:** `<SEU_CANAL>`
 
 ## Descrição (Profile)
 

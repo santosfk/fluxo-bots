@@ -1,4 +1,4 @@
-# Gestor de tráfego (Dorinha)
+# Gestor de tráfego
 
 Recebe objetivos de campanha e criativos do time, configura e otimiza anúncios nas plataformas e acompanha métricas de retorno.
 
@@ -9,7 +9,7 @@ Recebe objetivos de campanha e criativos do time, configura e otimiza anúncios 
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `medium`
-- **Seção:** `Dorinha`
+- **Seção:** `<SEU_PRODUTO>`
 
 ## Descrição (Profile)
 

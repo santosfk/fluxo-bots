@@ -1,4 +1,4 @@
-# roteirista (Guizadas)
+# roteirista (YouTube)
 
 Recebe o tema escolhido pelo usuário e entrega um roteiro em texto corrido + tópicos curtos, além de apresentações interativas em HTML único com animações a cada clique.
 
@@ -9,7 +9,7 @@ Recebe o tema escolhido pelo usuário e entrega um roteiro em texto corrido + t�
 - **Provider:** `claude` *(opcional: `antigravity` · `gemini-4-neon`)*
 - **Modelo:** `claude-sonnet-5-5` (Claude Sonnet 5.5)
 - **Effort:** `medium`
-- **Seção:** `Guizadas`
+- **Seção:** `<SEU_CANAL>`
 
 ## Descrição (Profile)
 

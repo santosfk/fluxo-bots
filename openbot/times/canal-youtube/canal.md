@@ -1,12 +1,12 @@
-# Canal: Guizadas
+# Canal: Time de YouTube (Tecnologia e React)
 
-Esteira completa de produção para canal de YouTube de tecnologia/IA e vídeos de react.
+Esteira completa de produção para um canal de YouTube: pesquisa de pauta, roteiro + slides HTML animados, edição de vídeo (React ou Multicam) e criação de thumbnails.
 
 ## Configuração do canal
 
-- **Nome:** `Guizadas`
-- **Título:** `Destinado à criação de conteúdo para o canal`
-- **Seção:** `Guizadas`
+- **Nome:** `<SEU_CANAL>`
+- **Título:** `Produção de conteúdo do canal`
+- **Seção:** `<SEU_CANAL>`
 - **Líder:** `roteirista`
 - **Membros:** `content researcher`, `roteirista`, `editor`, `thumbmaker`
 

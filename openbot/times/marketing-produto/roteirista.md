@@ -1,15 +1,15 @@
-# Roteirista (Dorinha)
+# Roteirista (Marketing de Produto)
 
 Recebe demandas do time de marketing e define a melhor abordagem de roteiro para conteúdos orgânicos, historinhas educativas e criativos de campanha.
 
 ## Configuração no OpenBot
 
-- **Nome:** `Roteirista` *(recomendado diferenciar como `Roteirista Dorinha` se houver outros roteiristas)*
-- **Título:** `dorinha`
+- **Nome:** `Roteirista` *(recomendado diferenciar com o nome do projeto se houver outros roteiristas)*
+- **Título:** `<SEU_PRODUTO>`
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `medium`
-- **Seção:** `Dorinha`
+- **Seção:** `<SEU_PRODUTO>`
 
 ## Descrição (Profile)
 

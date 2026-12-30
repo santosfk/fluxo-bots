@@ -1,4 +1,4 @@
-# content researcher (Guizadas)
+# content researcher
 
 Pesquisa diariamente temas recentes de tecnologia e IA, valida datas e fontes primárias e entrega até 3 sugestões compactas.
 
@@ -9,7 +9,7 @@ Pesquisa diariamente temas recentes de tecnologia e IA, valida datas e fontes pr
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-hydrogen` (Gemini Hydrogen)
 - **Effort:** `medium`
-- **Seção:** `Guizadas`
+- **Seção:** `<SEU_CANAL>`
 
 ## Descrição (Profile)
 

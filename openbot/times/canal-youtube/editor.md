@@ -1,4 +1,4 @@
-# editor (Guizadas)
+# editor (YouTube)
 
 Edita vídeos localmente usando scripts Python + FFmpeg + Whisper sem nunca sobrescrever os arquivos originais.
 
@@ -9,7 +9,7 @@ Edita vídeos localmente usando scripts Python + FFmpeg + Whisper sem nunca sobr
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `medium`
-- **Seção:** `Guizadas`
+- **Seção:** `<SEU_CANAL>`
 
 ## Como funciona na prática
 

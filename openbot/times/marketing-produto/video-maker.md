@@ -1,19 +1,19 @@
-# video maker (Dorinha)
+# video maker (Vídeos como Código)
 
 Constrói animações e vídeos de marketing **como código** usando um repositório dedicado de vídeos com design system próprio e dublagem via ElevenLabs.
 
 ## Configuração no OpenBot
 
 - **Nome:** `video maker`
-- **Título:** `dorinha`
+- **Título:** `<SEU_PRODUTO>`
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `high`
-- **Seção:** `Dorinha`
+- **Seção:** `<SEU_PRODUTO>`
 
 ## Como constrói animações na prática
 
-Opera dentro de um repositório dedicado (`<CAMINHO_DO_REPO_VIDEOS>`) que contém identidade visual (`brand/tokens.json`, fontes, telas do app) e dois frameworks de vídeo como código:
+Opera dentro de um repositório dedicado (`<CAMINHO_DO_REPO_VIDEOS>`) com identidade visual (`brand/tokens.json`, fontes, telas do app) e dois frameworks de vídeo como código:
 
 1. **`fframes` (padrão para novos vídeos):** escrito em Rust, desenha cada frame como uma árvore SVG na GPU via Skia com FFmpeg integrado. Entrega renders rápidos, preview em tempo real e animações com precisão de frame.
 2. **`HyperFrames` (secundário):** HTML/CSS + Chrome headless, usado quando o vídeo precisa de gravações reais, legendas sobre vídeo gravado, capturas de tela ou layout HTML complexo.

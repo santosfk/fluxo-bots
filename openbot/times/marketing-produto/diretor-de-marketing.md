@@ -1,15 +1,15 @@
-# Diretor de Marketing (Dorinha)
+# Diretor de Marketing
 
 Define estratégias de conteúdo orgânico e tráfego pago, coordena o time semanalmente e analisa métricas para escolher os melhores criativos.
 
 ## Configuração no OpenBot
 
 - **Nome:** `Diretor de Marketing`
-- **Título:** `dorinha`
+- **Título:** `<SEU_PRODUTO>`
 - **Provider:** `antigravity`
 - **Modelo:** `gemini-4-neon` (Gemini Neon)
 - **Effort:** `high`
-- **Seção:** `Dorinha`
+- **Seção:** `<SEU_PRODUTO>`
 
 ## Descrição (Profile)
 
